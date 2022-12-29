@@ -20,7 +20,7 @@
 
 
 
-# TASK ONE
+# TASK 1
 # ASSIGNING WEIGHTS TO OBJECTIVES
 
 
@@ -33,7 +33,7 @@ Use of standard parts | 6
 Cost | 4
 
 
-# TASK 4
+# TASK 2
 # PURGH CHART
 
 
