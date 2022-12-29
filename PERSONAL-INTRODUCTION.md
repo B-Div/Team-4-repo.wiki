@@ -6,7 +6,7 @@
 
 |Slno|Name|Address|Branch|Hobbies|Photo|
 |---|----|-----|----|-----|-----|
-|215|PRIYANKA Mendigeri|BELAGAVI|CIVIL ENGNEERING|SKETCHING|![IMG-20221213-WA0005](https://user-images.githubusercontent.com/120178270/209836354-1a1b7d36-05e2-438a-a44b-cbdb66379fb6.jpg)
+|215|PRIYANKA MENDIGERI|BELAGAVI|CIVIL ENGNEERING|SKETCHING|![IMG-20221213-WA0005](https://user-images.githubusercontent.com/120178270/209836354-1a1b7d36-05e2-438a-a44b-cbdb66379fb6.jpg)
 
 
 
