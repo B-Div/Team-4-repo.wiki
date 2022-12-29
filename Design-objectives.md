@@ -1,0 +1,57 @@
+
+![1672327068570](https://user-images.githubusercontent.com/120178270/209973778-0d510fb1-0c69-43f9-b6c0-ebab017b9cec.jpg)
+
+
+
+
+
+
+
+![IMG-20221229-WA0008](https://user-images.githubusercontent.com/120178270/209973549-6418147e-a1c4-48f7-b22c-546217f19e81.jpg)
+
+
+
+
+
+
+
+
+![1672326809872](https://user-images.githubusercontent.com/120178270/209973587-f8754a18-0f68-442b-8e68-801c2b198b85.jpg)
+
+
+
+# TASK ONE
+# ASSIGNING WEIGHTS TO OBJECTIVES
+
+
+Objectives | Weights
+-- | --
+Safety | 7
+Ease of use | 6
+Portability | 3
+Use of standard parts | 6
+Cost | 4
+
+
+# TASK 4
+# PURGH CHART
+
+
+
+Design   Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
+-- | -- | -- | -- | -- | --
+Safety | 7 | + | + | + |  Datum
+Ease of use | 6 | + | + | + |  Datum
+Portability | 3 | - | - | -- |  Datum
+Use of   standard parts | 6 | + | + | + |  Datum
+Cost | 4 | _ | + | + |  Datum
+Score(+) |   | 19 | 23 | 30 |  
+Score (-) |   | 7 | 3 | 6 |  
+Total |   | 12 | 20 | 24 |  
+
+
+
+</body>
+
+</html>
+
