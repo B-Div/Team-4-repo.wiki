@@ -34,7 +34,7 @@ Cost | 4
 
 
 # TASK 2
-# PURGH CHART
+# PUGH CHART
 
 
 
