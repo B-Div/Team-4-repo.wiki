@@ -40,14 +40,14 @@ Cost | 4
 
 Design   Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
-Safety | 7 | + | + | + |  Datum
-Ease of use | 6 | + | + | + |  Datum
-Portability | 3 | - | - | -- |  Datum
-Use of   standard parts | 6 | + | + | + |  Datum
-Cost | 4 | _ | + | + |  Datum
-Score(+) |   | 19 | 23 | 30 |  
-Score (-) |   | 7 | 3 | 6 |  
-Total |   | 12 | 20 | 24 |  
+Safety | 7 | + | Datum| + |  
+Ease of use | 6 | + | Datum | + |  
+Portability | 3 | - | Datum | -- |  
+Use of   standard parts | 6 | + | Datum | + |  
+Cost | 4 | _ | Datum | + |  
+Score(+) |   | 19 | 0| 30 |  
+Score (-) |   | 7 | 0| 6 |  
+Total |   | 12 | 0| 24 |  
 
 
 
