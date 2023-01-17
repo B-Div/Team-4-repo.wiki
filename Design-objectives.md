@@ -45,9 +45,9 @@ Ease of use | 6 | + | Datum | + |  
 Portability | 3 | - | Datum | -- |  
 Use of   standard parts | 6 | + | Datum | + |  
 Cost | 4 | _ | Datum | + |  
-Score(+) |   | 19 | 0| 30 |  
+Score(+) |   | 19 | 0| 23 |  
 Score (-) |   | 7 | 0| 6 |  
-Total |   | 12 | 0| 24 |  
+Total |   | 12 | 0| 17 |  
 
 
 
