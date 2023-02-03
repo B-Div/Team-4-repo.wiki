@@ -1,5 +1,5 @@
 ## MENTOR:SIR.TUSHAR.BIRJE
-![1672384715404](https://user-images.githubusercontent.com/120178270/210044789-c676ff6d-768b-423a-b8bf-b528fabeda31.jpg)
+![1672384715404]<img src="https://user-images.githubusercontent.com/120178270/210044789-c676ff6d-768b-423a-b8bf-b528fabeda31.jpg?w=4000" height="300" width="300"/>
 
 
 
