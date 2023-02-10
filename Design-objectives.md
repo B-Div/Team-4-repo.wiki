@@ -2,11 +2,12 @@
 ![17 1](https://user-images.githubusercontent.com/120178270/212860748-ff3370cc-440a-4806-8d13-c1e870bd3b1e.png)
 ## CONCEPT GENERATION 
 ###  CONCEPT 1
-![1672327068570](https://user-images.githubusercontent.com/120178270/209973778-0d510fb1-0c69-43f9-b6c0-ebab017b9cec.jpg)
+![reub](https://user-images.githubusercontent.com/120178270/218074830-c4a65445-caf5-4c6e-a22b-c8bbdb946023.jpg)
 ### Concept 2
-![IMG-20221229-WA0008](https://user-images.githubusercontent.com/120178270/209973549-6418147e-a1c4-48f7-b22c-546217f19e81.jpg)
+![nik](https://user-images.githubusercontent.com/120178270/218074751-27870789-82fe-4009-9b99-dfa94613dcca.jpg)
 ### Concept 3
-![1672326809872](https://user-images.githubusercontent.com/120178270/209973587-f8754a18-0f68-442b-8e68-801c2b198b85.jpg)
+![priy](https://user-images.githubusercontent.com/120178270/218074701-1e2aa7e3-06f0-419c-9507-f2c2023902fc.jpg)
+
 
 
 
