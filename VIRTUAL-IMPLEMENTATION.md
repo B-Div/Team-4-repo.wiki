@@ -9,4 +9,8 @@
 ## SPRINT-2
 ### CIRCUIT CONNECTION 
 ![IMG-20230207-WA0012](https://user-images.githubusercontent.com/120195604/217286800-cb7263dc-09f3-4fb4-9ac9-b04e84556232.jpg)
-
+## SPRINT-3
+###  CALCULATION
+![IMG-20230209-WA0016](https://user-images.githubusercontent.com/120195604/218919044-b093baf4-5d68-4cc0-86be-e1c92d031a34.jpg)
+![IMG-20230209-WA0015](https://user-images.githubusercontent.com/120195604/218919047-c1a9bb1a-3806-4bf5-a824-0fd29698c617.jpg)
+![IMG-20230209-WA0014](https://user-images.githubusercontent.com/120195604/218919054-386ac5eb-b203-473b-ad1f-626270b39f20.jpg)
