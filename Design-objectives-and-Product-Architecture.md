@@ -46,20 +46,11 @@ Score(+) |   |0| 19| 23 |  
 Score (-) |   | 0| 7| 6 |  
 Total |   | 0 | 12| 17 |  
 
-
-
-</body>
-
-</html>
+## SELECTED CONCEPT 
+![IMG_20230215_092815](https://user-images.githubusercontent.com/120195604/219449544-145ffbcd-54f8-46fa-9f21-6b91e99845ae.jpg)
 
 
 
-Activity 3    : Interaction Details
- -- | -- | -- | -- | --
-Subsystem | Subsystem 1 | Subsystem 2 | Subsytem 3 |    
-Spatial | 0 | 0 | 0 |   |  
-Data | X | 0 | 0 |   |  
-Material | 0 | X | 0 |   |  
 
 
 
