@@ -68,9 +68,13 @@ Based on Standard Chart we selected the DC Motor of 300rpm for our project.
 For 2 DC Motor 
 
 300MA×2=600MA
+
 FOS=1.5
+
 600MA×1.5=900MA
+
          =0.9A
+
          =1A
 
 THE SUITABLE ADAPTER IS 12V
