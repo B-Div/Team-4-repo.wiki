@@ -43,8 +43,8 @@ Portability | 3 |Datum|-| -- |  
 Use of   standard parts | 6 |Datum| +| + |  
 Cost | 4 |Datum|-| + |  
 Score(+) |   |0| 19| 23 |  
-Score (-) |   | 0| 7| 6 |  
-Total |   | 0 | 12| 17 |  
+Score (-) |   | 0| 7| 6|  
+Total |   | 0 | 12| 17|  
 
 ## SELECTED CONCEPT 
 ![IMG_20230215_092815](https://user-images.githubusercontent.com/120195604/219449544-145ffbcd-54f8-46fa-9f21-6b91e99845ae.jpg)
